@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>My website example - Edgar</h1>
+        <button class="hamburger">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </button>
+    </header>
+    <nav role="navigation">
+        <a href="#about-me">About me</a>
+        <a href="#projects">Projects</a>
+        <a href="#technical-skills">Technical Skills</a>
+        <a href="#soft-skills">Soft Skills</a>
+        <a href="#form-contact">Contact</a>
+    </nav>
+
+    <section class="about-me" id="about-me">
+        <h2>About me</h2>
+        <p>This is a description about me.</p>
+    </section>
+
+    <section class="projects-container" id="projects">
+        <h2>Projects</h2>
+        <p>This is a description of my projects.</p>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="design">Design</button>
+            <button class="filter-btn" data-filter="development">Development</button>
+        </div>
+
+        <article class="project-card" data-category="design">
+            <figure>
+                <img class="lightbox-trigger" src="https://i.pinimg.com/736x/2e/67/8b/2e678be9e4fdb17c0e72d26aa646c65e.jpg" alt="Project 1 - Spider-Man">
+                <figcaption>Project 1 - Spider-Man</figcaption>
+            </figure>
+        </article>
+        <article class="project-card" data-category="development">
+            <figure>
+                <img class="lightbox-trigger" src="https://i.pinimg.com/236x/01/34/4e/01344e0485c395557ccc293c6b2b7bbb.jpg" alt="Project 2 - Rude Mouse">
+                <figcaption>Project 2 - Rude Mouse </figcaption>
+            </figure>
+        </article>
+    </section>
+
+    <section class="technical-skills" id="technical-skills">
+        <h2>Technical Skills</h2>
+        <p>This is a description of my technical skills.</p>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ul>
+    </section>
+
+    <section class="soft-skills" id="soft-skills">
+        <h2>Soft Skills</h2>
+        <p>This is a description of my soft skills.</p>
+        <ul>
+            <li>Communication</li>
+            <li>Teamwork</li>
+            <li>Problem-solving</li>
+        </ul>
+    </section>
+
+    <section class="form-contact" id="form-contact">
+        <h2>Contact me!!!</h2>
+        <form action="submit_form.js" method="post" id="contact-form">
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name">
+                <span class="error-message" id="name-error"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
+                <span class="error-message" id="email-error"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="4" cols="50"></textarea>
+                <span class="error-message" id="message-error"></span>
+            </div>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <article>
+        <h2>Article</h2>
+    </article>
+
+    <footer>
+        <h3>Footer</h3>
+    </footer>
+
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-image" src="" alt="">
+        <span class="lightbox-prev">&#10094;</span>
+        <span class="lightbox-next">&#10095;</span>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
